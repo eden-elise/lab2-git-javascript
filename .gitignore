@@ -1,0 +1,12 @@
+# Dependencies - usually you don't want to save the multitude of files npm may contain
+node_modules/
+
+#Environment
+.env
+
+#OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
