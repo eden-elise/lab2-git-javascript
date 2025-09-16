@@ -13,6 +13,11 @@ npm install
 node index.js
 ```
 
+## Features
+- **Math utilities**: Basic arithmetic, factorial, power operations
+- **String utilities**: Reverse, capitalize, palindrome checking
+- **Array utilities**: Sum, average, filtering, duplicate removal
+
 ## Author
 [Eden Tripp](mailto:edentripp@sandiego.edu)
 
