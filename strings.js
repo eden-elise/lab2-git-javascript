@@ -39,7 +39,7 @@ export function countVowels(str) {
     if (typeof str !== "string") {
         throw new TypeError('Input must be a string');
     }
-    const Vowels = 'aeiouAEIOU';
+    const vowels = 'aeiouAEIOU';
     let count = 0;
     for (let char of str) {
         if (vowels.includes(char)) {
