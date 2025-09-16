@@ -10,8 +10,12 @@
  * @returns {string} Reverse string
  */
 export function reverse(str) {
-    return "Stubbed";
+    if (typeof str !== "string") {
+        throw new TypeError('str must be a string');
+    }
+    return str.split('').reverse().join('');
 }
+
 
 /**
  * Capitalize the first letter of a string
