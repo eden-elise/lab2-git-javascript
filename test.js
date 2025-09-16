@@ -17,6 +17,10 @@ describe('Math Module', () => {
         });
     });
 
+    it('should throw error when adding strings ', () => {
+        assert.throws(() => math.add("two", "five"), /Cannot add strings!/);
+    });
+
     it('should throw error when dividing by zero', () => {
         assert.throws(() => math.divide(10, 0), /Cannot divide by zero/);
     });
@@ -24,6 +28,10 @@ describe('Math Module', () => {
     describe('Advanced operations', () => {
         it('should calculate power correctly', () => {
             assert.equal(math.power(2, 8), 256);
+        });
+
+        it('should return 1 for any number to the power of 0', () => {
+            assert.equal(math.power(7, 0), 1);
         });
 
         it('should throw error for negative square root', () => {
@@ -41,6 +49,10 @@ describe('String Module', () => {
         it('should throw error for non-string input to reverse', () => {
             assert.throws(() => strings.reverse(123), /Input must be a string/);
         });
+
+        it('should return empty string when reversing empty string', () => {
+            assert.equal(strings.reverse(''), '');
+        });
     });
 });
 
@@ -53,6 +65,10 @@ describe('Array Module', () => {
 
         it('should throw error for empty array average', () => {
             assert.throws(() => arrays.average([]), /Input must be a non-empty array/);
+        });
+
+        it('should compute average correctly', () => {
+            assert.equal(arrays.average([2, 4, 6]), 4);
         });
     });
 });

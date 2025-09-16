@@ -11,6 +11,9 @@
  * @returns {number} Sum of a and b
  */
 export function add(a, b) {
+    if ((typeof a !== "number") || (typeof b !== "number")) {
+        throw new Error("Cannot add strings!");
+    }
     return a + b;
 }
 
@@ -53,7 +56,7 @@ export function divide(a, b) {
  * @param {number} power - power
  * @returns {number} base^power
  */
-function power(base, power) {
+export function power(base, power) {
     return Math.pow(base, power);
 }
 /**
@@ -62,9 +65,9 @@ function power(base, power) {
  * @returns {number} Sqrt(n)
  * @throws {Error} if n is less than 0
  */
-function sqrt(n) {
+export function sqrt(n) {
     if (n<0){
-        throw new Error("Cannot calculate square root of a negative number");
+        throw new Error("Cannot calculate square root of negative number");
     }
     return Math.sqrt(n);
 }
@@ -75,7 +78,7 @@ function sqrt(n) {
  * @returns {number} n!
  * @throws {Error} if n is less than 0
  */
-function factorial(n) {
+export function factorial(n) {
     if (n < 0) {
         throw new Error("Factorial not defined for negative number");
     }
