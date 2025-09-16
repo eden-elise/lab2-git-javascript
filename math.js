@@ -1,28 +1,67 @@
-// math utility functions
+/**
+ * Math utilities for learning purposes
+ * @file 'math.js'
+ * @author 'Eden Tripp'
+ */
 
-function add(a, b) {
+/**
+ * Add two numbers
+ * @param {number} a - First Number
+ * @param {number} b - Second number
+ * @returns {number} Sum of a and b
+ */
+export function add(a, b) {
     return a + b;
 }
 
-function subtract(a, b) {
+/**
+ * Subtract two numbers
+ * @param {number} a - First Number
+ * @param {number} b - Second number
+ * @returns {number} Difference of a and b
+ */
+export function subtract(a, b) {
     return a - b;
 }
 
-function multiply(a, b) {
+/**
+ * Multiply two numbers
+ * @param {number} a - First Number
+ * @param {number} b - Second number
+ * @returns {number} Product of a and b
+ */
+export function multiply(a, b) {
     return a * b;
 }
 
-function divide(a, b) {
+/**
+ * Divide two numbers
+ * @param {number} a - First Number
+ * @param {number} b - Second number
+ * @returns {number} Quotient
+ * @throws {Error} If b is zero
+ */
+export function divide(a, b) {
     if (b === 0) {
         throw new Error('Cannot divide by zero');
     }
     return a / b;
 }
-
+/**
+ * Raises a number to a power
+ * @param {number} base - First Number
+ * @param {number} power - power
+ * @returns {number} base^power
+ */
 function power(base, power) {
     return Math.pow(base, power);
 }
-
+/**
+ * Takes the sqrt of a number
+ * @param {number} n - Number
+ * @returns {number} Sqrt(n)
+ * @throws {Error} if n is less than 0
+ */
 function sqrt(n) {
     if (n<0){
         throw new Error("Cannot calculate square root of a negative number");
@@ -30,6 +69,12 @@ function sqrt(n) {
     return Math.sqrt(n);
 }
 
+/**
+ * Takes the factorial of a number n
+ * @param {number} n - Number
+ * @returns {number} n!
+ * @throws {Error} if n is less than 0
+ */
 function factorial(n) {
     if (n < 0) {
         throw new Error("Factorial not defined for negative number");
@@ -44,13 +89,5 @@ function factorial(n) {
 
 
 
-//Test the functions with console.log
-console.log('Test Math Functions');
-console.log('add(3, 5) =', add(3, 5));
-console.log('subtract(10, 4) =', subtract(10, 4));
-console.log('multiply(3, 7) =', multiply(3, 7));
-console.log('divide(20, 4) =', divide(20, 4));
-console.log('power(2, 8) =', power(2, 8)); //should be 256
-console.log('sqrt(16) =', sqrt(16)); //should be 4
-console.log('factorial(5) =',factorial(5));
+
 
