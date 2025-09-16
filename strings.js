@@ -11,7 +11,7 @@
  */
 export function reverse(str) {
     if (typeof str !== "string") {
-        throw new TypeError('str must be a string');
+        throw new TypeError('Input must be a string');
     }
     return str.split('').reverse().join('');
 }
@@ -23,7 +23,11 @@ export function reverse(str) {
  * @returns {string} Capitalized string
  */
 export function capitalize(str){
-    return "stubbed";
+    if (typeof str !== "string") {
+        throw new TypeError('Input must be a string');
+    }
+    if (str.length === 0) return '';
+    return str[0].toUpperCase() + str.slice(1).toLowerCase();
 }
 
 /**
@@ -32,7 +36,17 @@ export function capitalize(str){
  * @returns {number} Number of vowels
  */
 export function countVowels(str) {
-    return "stubbed";
+    if (typeof str !== "string") {
+        throw new TypeError('Input must be a string');
+    }
+    const vowels = 'aeiouAEIOU';
+    let count = 0;
+    for (let char of str) {
+        if (vowels.includes(char)) {
+            count++;
+        }
+    }
+    return count;
 }
 
 /**
@@ -41,5 +55,10 @@ export function countVowels(str) {
  * @returns {boolean} True if palindrome
  */
 export function isPalindrome(str){
-    return "stubbed";
+    if (typeof str !== "string") {
+        throw new TypeError('Input must be a string');
+    }
+    const cleaned = str.replace(/\s/g, '').toLowerCase();
+    const reversed = cleaned.split('').reverse().join('');
+    return cleaned === reversed;
 }
